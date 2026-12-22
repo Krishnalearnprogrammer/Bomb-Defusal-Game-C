@@ -32,10 +32,8 @@ int main() {
             printf("-> HINT: Secret code is LOWER than %d!\n\n", guess);
         }
 
-        attempts--; // Ek chance kam hoga
+        attempts--; 
     }
-
-    // 5 baar galat hone par Bomb Blast
     printf("\n          _.-^^---....,,--       \n");
     printf("      _--                  --_   \n");
     printf("     <                        >) \n");
